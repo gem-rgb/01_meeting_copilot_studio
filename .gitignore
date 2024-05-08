@@ -1,0 +1,10 @@
+apps/web/node_modules/
+apps/web/dist/
+services/api/__pycache__/
+services/api/.venv/
+services/audio-worker/target/
+*.pyc
+*.pyo
+.DS_Store
+
+data/*.bin

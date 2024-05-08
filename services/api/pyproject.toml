@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools==75.8.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meeting-copilot-api"
+version = "0.1.0"
+description = "Rule-based meeting summary API"
+requires-python = ">=3.11"
+
+[project.scripts]
+meeting-copilot-api = "app.server:main"

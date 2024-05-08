@@ -1,0 +1,11 @@
+{
+  "base_commit": "placeholder_will_be_updated",
+  "fail_to_pass": [
+    "test_classify_decision_line"
+  ],
+  "pass_to_pass": [],
+  "test_patch": "diff --git a/services/api/tests/test_analytics.py b/services/api/tests/test_analytics.py\nindex e69de29..1234567 100644\n--- a/services/api/tests/test_analytics.py\n+++ b/services/api/tests/test_analytics.py\n@@ -28,6 +28,12 @@ class AnalyticsTests(unittest.TestCase):\n         score = meeting_score(demo_session())\n         self.assertGreaterEqual(score, 75)\n         self.assertLessEqual(score, 100)\n+\n+    def test_classify_decision_line(self):\n+        from app.analytics import _classify_line\n+        self.assertEqual(_classify_line(\"The budget was approved by the team.\"), \"decision\")\n+        self.assertEqual(_classify_line(\"We confirmed the release date.\"), \"decision\")\n+\n \n if __name__ == \"__main__\":\n     unittest.main()\n",
+  "selected_test_files_to_run": [
+    "services/api/tests/test_analytics.py"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Meeting Copilot API",
+    "version": "0.1.0",
+    "description": "HTTP surface for meeting summaries and health checks."
+  },
+  "paths": {
+    "/health": {
+      "get": {
+        "summary": "Health check",
+        "responses": {
+          "200": {
+            "description": "Service is healthy"
+          }
+        }
+      }
+    },
+    "/api/meeting": {
+      "get": {
+        "summary": "Meeting overview",
+        "responses": {
+          "200": {
+            "description": "Meeting summary payload"
+          }
+        }
+      }
+    }
+  }
+}
